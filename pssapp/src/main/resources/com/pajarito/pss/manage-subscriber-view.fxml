@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.pajarito.pss.controller.ManageSubscriberController"
+           prefWidth="400" prefHeight="600"
+           style="-fx-background-color: #FFFFFF;">
+    <BorderPane maxWidth="360" maxHeight="520"
+                style="-fx-background-color: #FFFFFF; -fx-background-radius: 18; -fx-border-color: #E0E0E0; -fx-border-width: 1.5; -fx-border-radius: 18; -fx-effect: dropshadow(gaussian,rgba(0,0,0,0.08),8,0,0,2);">
+        <top>
+            <HBox alignment="CENTER" spacing="10"
+                  style="-fx-background-color: #FFFFFF; -fx-background-radius: 18 18 0 0; -fx-padding: 18; -fx-border-color: #E0E0E0; -fx-border-width: 0 0 1 0;">
+                <ImageView fitHeight="28" fitWidth="28" pickOnBounds="true" preserveRatio="true" style="-fx-translate-y: 2;">
+                    <image>
+                        <Image url="@/images/messenger-logo.png"/>
+                    </image>
+                </ImageView>
+                <Label text="Manage Subscribers"
+                       style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #181A1B;"/>
+            </HBox>
+        </top>
+        <center>
+            <VBox spacing="16" alignment="CENTER" style="-fx-padding: 24 24 8 24;">
+                <ListView fx:id="subscriberList" prefHeight="260" prefWidth="260"
+                          style="-fx-background-color: #F8F9FA; -fx-control-inner-background: #F8F9FA; -fx-text-fill: #23272A; -fx-background-radius: 10;"/>
+                <Label fx:id="errorLabel" textFill="#FF5C5C" style="-fx-font-size: 13px;"/>
+            </VBox>
+        </center>
+        <bottom>
+            <HBox spacing="10" alignment="CENTER" style="-fx-padding: 16;">
+                <Button text="Select" minWidth="70" onAction="#onSelectSubscriber"
+                        style="-fx-background-color: #181A1B; -fx-text-fill: #FFFFFF; -fx-background-radius: 16;"/>
+                <Button text="Create" minWidth="70" onAction="#onAddSubscriber"
+                        style="-fx-background-color: #181A1B; -fx-text-fill: #FFFFFF; -fx-background-radius: 16;"/>
+                <Button text="Delete" minWidth="70" onAction="#onDeleteSubscriber"
+                        style="-fx-background-color: #181A1B; -fx-text-fill: #FFFFFF; -fx-background-radius: 16;"/>
+                <Button text="Cancel" minWidth="70" onAction="#onCancelClick"
+                        style="-fx-background-color: transparent; -fx-text-fill: #181A1B;"/>
+            </HBox>
+        </bottom>
+    </BorderPane>
+</StackPane>

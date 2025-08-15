@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.pajarito.pss.controller.CreateSubscriberController"
+           prefWidth="400" prefHeight="600"
+           style="-fx-background-color: #FFFFFF;">
+    <BorderPane maxWidth="360" maxHeight="520"
+                style="-fx-background-color: #FFFFFF; -fx-background-radius: 18; -fx-border-color: #E0E0E0; -fx-border-width: 1.5; -fx-border-radius: 18; -fx-effect: dropshadow(gaussian,rgba(0,0,0,0.08),8,0,0,2);">
+        <top>
+            <HBox alignment="CENTER" spacing="10"
+                  style="-fx-background-color: #FFFFFF; -fx-background-radius: 18 18 0 0; -fx-padding: 18; -fx-border-color: #E0E0E0; -fx-border-width: 0 0 1 0;">
+                <ImageView fitHeight="28" fitWidth="28" pickOnBounds="true" preserveRatio="true" style="-fx-translate-y: 2;">
+                    <image>
+                        <Image url="@/images/messenger-logo.png"/>
+                    </image>
+                </ImageView>
+                <Label text="Create Subscriber"
+                       style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #181A1B;"/>
+            </HBox>
+        </top>
+        <center>
+            <VBox alignment="CENTER" spacing="24" style="-fx-padding: 48 32 24 32;">
+                <TextField fx:id="nameField" promptText="Subscriber name" maxWidth="220"
+                           style="-fx-background-color: #F8F9FA; -fx-text-fill: #23272A; -fx-background-radius: 12;"/>
+                <Label fx:id="errorLabel" textFill="#FF5C5C" style="-fx-font-size: 13px;"/>
+            </VBox>
+        </center>
+        <bottom>
+            <HBox alignment="CENTER" spacing="16" style="-fx-padding: 16;">
+                <Button text="Continue" minWidth="120" onAction="#onContinueClick"
+                        style="-fx-background-color: #181A1B; -fx-text-fill: #FFFFFF; -fx-background-radius: 16;"/>
+            </HBox>
+        </bottom>
+    </BorderPane>
+</StackPane>
